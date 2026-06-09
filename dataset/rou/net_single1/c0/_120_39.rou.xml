@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2024-07-19 00:13:50 by Eclipse SUMO jtrrouter Version 1.17.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/jtrrouterConfiguration.xsd">
+
+    <input>
+        <net-file value="/public2/home/wushenghao/project/LMM/data/net/net_single1.net.xml"/>
+        <route-files value="/public2/home/wushenghao/project/LMM/data/trip/net_single1.trip.xml"/>
+        <turn-ratio-files value="/public2/home/wushenghao/project/LMM/data/turndefs/net_single1.turndefs.xml"/>
+    </input>
+
+    <output>
+        <output-file value="/public2/home/wushenghao/project/LMM/data/rou/net_single1/c0/_120_39.rou.xml"/>
+    </output>
+
+    <processing>
+        <randomize-flows value="true"/>
+        <accept-all-destinations value="true"/>
+    </processing>
+
+    <defaults>
+        <departlane value="random"/>
+    </defaults>
+
+    <report>
+        <no-warnings value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <random_number>
+        <seed value="1"/>
+    </random_number>
+
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vehicle id="0.0" depart="0.24" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.1" depart="1.05" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.2" depart="5.27" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.0" depart="14.54" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="1.1" depart="15.92" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.3" depart="21.44" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.4" depart="21.76" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.5" depart="22.81" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.6" depart="26.10" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.7" depart="28.11" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.2" depart="28.74" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.8" depart="33.23" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.3" depart="36.07" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="1.4" depart="54.58" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="1.5" depart="56.42" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.9" depart="58.07" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.10" depart="63.05" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.11" depart="69.60" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.6" depart="70.70" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.12" depart="71.76" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.13" depart="73.35" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.14" depart="78.36" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.15" depart="78.79" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.16" depart="81.79" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.17" depart="87.90" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.18" depart="88.69" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.19" depart="91.85" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.20" depart="99.34" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.21" depart="99.78" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.22" depart="101.06" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.23" depart="113.26" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.24" depart="117.57" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.25" depart="117.58" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.26" depart="128.04" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.27" depart="128.90" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.28" depart="130.09" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.29" depart="146.31" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.30" depart="148.21" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.31" depart="167.30" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.32" depart="169.69" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.7" depart="175.32" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.33" depart="176.49" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.34" depart="176.64" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.35" depart="188.32" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.36" depart="190.34" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.8" depart="191.78" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.37" depart="194.77" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.38" depart="197.68" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.39" depart="205.90" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.40" depart="206.11" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.41" depart="212.44" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.42" depart="214.14" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.9" depart="220.45" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.43" depart="220.46" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.44" depart="229.52" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.10" depart="237.97" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.45" depart="246.32" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.46" depart="249.74" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.47" depart="250.78" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.48" depart="254.28" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.49" depart="264.32" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.11" depart="264.33" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.50" depart="267.12" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.12" depart="270.29" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="1.13" depart="270.79" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="1.14" depart="275.38" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.51" depart="275.83" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.15" depart="283.08" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.52" depart="293.37" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.53" depart="294.10" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.54" depart="295.63" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.55" depart="296.02" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.16" depart="296.40" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.56" depart="296.79" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.57" depart="304.90" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.17" depart="310.16" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="1.18" depart="313.76" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.58" depart="314.24" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.59" depart="315.86" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.60" depart="323.90" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.19" depart="336.13" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.61" depart="338.71" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.62" depart="342.23" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.63" depart="342.95" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.64" depart="350.47" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.20" depart="353.07" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.65" depart="357.64" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.21" depart="362.72" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.66" depart="365.21" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.67" depart="368.31" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.68" depart="369.14" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.69" depart="369.98" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.70" depart="370.40" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.71" depart="371.10" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.72" depart="371.40" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.22" depart="376.23" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.73" depart="377.44" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.23" depart="377.50" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="1.24" depart="377.70" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="1.25" depart="378.14" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="1.26" depart="382.45" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.74" depart="384.74" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.75" depart="390.71" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.76" depart="393.23" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.27" depart="394.96" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.77" depart="395.25" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.28" depart="397.73" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.78" depart="401.66" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.79" depart="404.49" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.80" depart="406.38" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.29" depart="410.44" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.81" depart="412.65" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.82" depart="413.83" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.83" depart="420.01" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.30" depart="425.10" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.84" depart="432.76" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.85" depart="436.97" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.86" depart="438.03" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.87" depart="440.16" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.88" depart="441.54" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.31" depart="443.42" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.89" depart="444.26" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.90" depart="447.74" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.32" depart="449.86" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.91" depart="454.01" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.33" depart="457.18" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.92" depart="457.61" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.93" depart="461.83" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.94" depart="470.77" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.95" depart="470.92" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.96" depart="475.11" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.97" depart="478.23" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.98" depart="478.55" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.99" depart="483.93" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.100" depart="486.57" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.34" depart="486.72" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.101" depart="488.29" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.102" depart="491.26" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.103" depart="491.76" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.104" depart="499.02" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.105" depart="501.51" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.35" depart="503.89" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.106" depart="506.31" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.107" depart="507.16" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.108" depart="510.15" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.109" depart="513.30" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.110" depart="523.93" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.111" depart="535.12" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.112" depart="540.57" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.113" depart="545.08" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.114" depart="555.16" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.36" depart="562.41" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.115" depart="575.96" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.116" depart="576.65" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.117" depart="588.63" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="1.37" depart="593.54" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="1.38" depart="595.41" departLane="random">
+        <route edges="w_t t_e"/>
+    </vehicle>
+    <vehicle id="0.118" depart="599.66" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+    <vehicle id="0.119" depart="599.89" departLane="random">
+        <route edges="n_t t_s"/>
+    </vehicle>
+</routes>

@@ -1,0 +1,7 @@
+numpy
+scikit-fuzzy
+deap
+matplotlib
+pandas
+sumolib
+traci

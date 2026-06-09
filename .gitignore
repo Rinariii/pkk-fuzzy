@@ -1,0 +1,26 @@
+# Python virtual environment and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+# SUMO temporary and generated outputs
+network/sumo_dataset_*.sumocfg
+network/intersection.nod.xml
+network/intersection.edg.xml
+network/intersection.con.xml
+network/intersection.tld.xml
+network/intersection.net.xml
+network/routes_*.rou.xml
+network/sumo_*.sumocfg
+network/routes.rou.xml
+network/sumo.sumocfg
+
+# VS Code and OS files
+.vscode/
+.DS_Store
+Thumbs.db

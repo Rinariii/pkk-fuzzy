@@ -1,0 +1,2 @@
+average_waiting_time,average_queue_length,average_travel_time,throughput,scenario,controller
+19.110294117647058,3.510094212651413,67.50735294117646,136,high,Fuzzy

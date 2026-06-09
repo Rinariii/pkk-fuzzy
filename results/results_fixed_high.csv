@@ -1,0 +1,2 @@
+average_waiting_time,average_queue_length,average_travel_time,throughput,scenario,controller
+19.080882352941178,3.4819277108433737,75.03676470588235,136,high,Fixed-Time
